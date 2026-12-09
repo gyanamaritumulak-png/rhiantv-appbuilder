@@ -1,8 +1,9 @@
-{
+﻿{
   "appId": "com.rhiantv.appbuilder",
   "appName": "RhianTv AppBuilder",
   "webDir": "www",
   "server": {
-    "androidScheme": "https"
+    "url": "https://rhiantv-appbuilder.vercel.app",
+    "cleartext": true
   }
 }
