@@ -1,0 +1,8 @@
+{
+  "appId": "com.rhiantv.appbuilder",
+  "appName": "RhianTv AppBuilder",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
